@@ -7,6 +7,7 @@ module dev.fwgs.wallttracker {
     requires org.kordamp.ikonli.javafx;
     requires org.kordamp.bootstrapfx.core;
     requires eu.hansolo.tilesfx;
+    requires java.sql;
 
     opens dev.fwgs.wallttracker to javafx.fxml;
     exports dev.fwgs.wallttracker;
