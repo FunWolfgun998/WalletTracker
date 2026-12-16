@@ -1,4 +1,4 @@
-module dev.fwgs.wallttracker {
+module dev.fwgs.wallettracker {
     requires javafx.controls;
     requires javafx.fxml;
     requires javafx.web;
@@ -9,6 +9,6 @@ module dev.fwgs.wallttracker {
     requires eu.hansolo.tilesfx;
     requires java.sql;
 
-    opens dev.fwgs.wallttracker to javafx.fxml;
-    exports dev.fwgs.wallttracker;
+    opens dev.fwgs.wallettracker to javafx.fxml;
+    exports dev.fwgs.wallettracker;
 }

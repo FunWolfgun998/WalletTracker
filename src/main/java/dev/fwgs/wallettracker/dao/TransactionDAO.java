@@ -1,4 +1,4 @@
-package dev.fwgs.wallttracker.dao;
+package dev.fwgs.wallettracker.dao;
 
 import model.Transaction;
 import java.sql.*;

@@ -1,4 +1,4 @@
-package dev.fwgs.wallttracker.model;
+package dev.fwgs.wallettracker.model;
 
 public class Wallet {
     private int id;

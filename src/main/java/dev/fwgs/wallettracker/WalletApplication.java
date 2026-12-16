@@ -1,4 +1,4 @@
-package dev.fwgs.wallttracker;
+package dev.fwgs.wallettracker;
 
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
