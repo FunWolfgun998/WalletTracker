@@ -1,6 +1,6 @@
 package dev.fwgs.wallettracker.dao;
 
-import model.Transaction;
+import dev.fwgs.wallettracker.model.Transaction;
 import java.sql.*;
 import java.time.LocalDate;
 import java.util.ArrayList;

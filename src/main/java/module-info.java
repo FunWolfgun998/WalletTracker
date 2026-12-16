@@ -11,4 +11,5 @@ module dev.fwgs.wallettracker {
 
     opens dev.fwgs.wallettracker to javafx.fxml;
     exports dev.fwgs.wallettracker;
+    opens dev.fwgs.wallettracker.controllers to javafx.fxml;
 }

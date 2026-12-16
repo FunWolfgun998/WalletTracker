@@ -9,7 +9,11 @@ public class DatabaseManager {
     private static final String URL = "jdbc:sqlite:wallet_tracker.db";
 
     public static Connection getConnection() throws SQLException {
-        return DriverManager.getConnection(URL);
+        Connection conn = DriverManager.getConnection(URL);
+        try (Statement stmt = conn.createStatement()) {
+            stmt.execute("PRAGMA foreign_keys = ON;");
+        }
+        return conn;
     }
 
     public static void initDatabase() {
@@ -41,6 +45,10 @@ public class DatabaseManager {
             stmt.execute(createWallets);
             stmt.execute(createCurrencies);
             stmt.execute(createTransactions);
+            stmt.execute("""
+                INSERT OR IGNORE INTO currencies (code, name) VALUES
+                ('EUR', 'Euro'), ('USD', 'US Dollar'), ('GBP', 'British Pound'), ('RON', 'Romanian Leu');
+            """);
         } catch (SQLException e) {
             e.printStackTrace();
         }
